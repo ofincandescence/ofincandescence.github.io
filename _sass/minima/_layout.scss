@@ -3,7 +3,7 @@
  */
 
 .site-header {
-  background-image: $background-image, linear-gradient(to bottom, $header-tint, darken($incandescence-color, 10%) 200%);
+  background-image: $background-image, linear-gradient(to bottom, $header-tint, $header-tint-2);
   background-repeat: no-repeat;
   background-attachment: fixed, local;
   background-size: cover;
