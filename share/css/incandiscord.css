@@ -178,6 +178,9 @@ li[class*=messageListItem_][data-author-username^="Watcher | Incandescence"] {
         
         &:not(:has(.avatar_2i8Bfm)) {
             padding-left: 15px;
+            .timestamp_2i8Bfm {
+                display: none;
+            }
         }
 
         &::before {
@@ -242,5 +245,12 @@ li[class*=messageListItem_][data-author-username^="Watcher | Incandescence"] {
         background-blend-mode: hard-light;
         border: 1px solid var(--void-color);
         border-radius: 0;
+    }
+
+    .timestamp_2i8Bfm {
+        margin-left: 10px;
+        font-family: 'Courier Prime' !important;
+        font-size: x-small;
+        mix-blend-mode: screen;
     }
 }
