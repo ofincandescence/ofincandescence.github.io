@@ -10,7 +10,7 @@ li[class*=messageListItem_][data-author-username^="of_incandescence"] {
     --link-color: #6756e0;
     --link-color-visited: #6f2a54;
     --link-color-glow: #a8c1ff;
-    --background-image: url('https://ofincandescence.com/assets/images/stratum_clouds_blurred.png') !important;
+    --background-image: url('https://ofincandescence.com/assets/images/stratum_clouds_blurred.png');
 
     div[class*="message_"] {
         padding-top: 5px;
@@ -47,12 +47,12 @@ li[class*=messageListItem_][data-author-username^="of_incandescence"] {
         paint-order: stroke fill;
     }
 
-    img[class*=avatar_2i8Bfm] {
+    .avatar_2i8Bfm {
         border: 1px solid var(--bright-incandescence-color);
         box-shadow: 0px 0px 3px 1px var(--incandescence-color), 0px 0px 8px 3px var(--dark-incandescence-color);
     }
 
-    img[class*=avatarDecoration_2i8Bfm] {
+    .avatarDecoration_2i8Bfm {
         display: none !important;
     }
 
@@ -155,5 +155,92 @@ li[class*=messageListItem_][data-author-username^="of_incandescence"] {
 
     .timestamp_2i8Bfm {
         color: var(--bright-incandescence-color);
+    }
+}
+
+li[class*=messageListItem_][data-author-username^="Watcher | Incandescence"] {
+    --ripple-color: #685afb;
+    --void-color: #ffba5e;
+    --background-image: url('https://ofincandescence.com/share/css/images/ripple%20-%20flat%20-%204.png');
+    --ripple-icon: url('https://ofincandescence.com/share/css/images/ripplescreen%20-%20ripple5.0.png');
+
+    div[class*="message_"] {
+        padding-top: 6px;
+        padding-bottom: 6px;
+        padding-left: 70px;
+        margin: 10px;
+        border-radius: 0;
+        background: transparent !important;
+        border: 1px solid var(--ripple-color);
+        border-left-color: var(--void-color);
+        border-top-color: var(--void-color);
+        overflow: hidden;
+        
+        &:not(:has(.avatar_2i8Bfm)) {
+            padding-left: 15px;
+        }
+
+        &::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background-image: var(--background-image) !important;
+            background-repeat: no-repeat !important;
+            background-attachment: fixed !important;
+            background-size: cover !important;
+            box-shadow: inset -8px -8px 16px 0px var(--ripple-color), inset 8px 8px 16px 0px var(--void-color);
+            opacity: 0.5;
+            z-index: -1;
+        }
+    }
+
+    div[class*="messageContent_"] {
+        font-family: 'Segoe UI' sans-serif !important;
+        font-weight: 500;
+        font-smooth: never !important;
+        -webkit-font-smoothing: none !important;
+        font-size: 12pt !important;
+        text-shadow: -1px -1px 1px var(--void-color), 1px 1px 2px var(--ripple-color);
+    }
+
+    .avatar_2i8Bfm {
+        left: 8px;
+        top: 8px;
+        margin: -48px;
+        padding: 48px;
+        background-image: var(--background-image), var(--ripple-icon), linear-gradient(to right, white, var(--void-color)) !important;
+        background-repeat: no-repeat !important;
+        background-position: initial, center, center !important;
+        background-attachment: fixed, local, local !important;
+        background-size: cover, cover, cover !important;
+        background-blend-mode: hard-light !important;
+        z-index: -1;
+    }
+
+    .header_2i8Bfm {
+        overflow: visible;
+    }
+
+    .username_2i8Bfm {
+        font-family: 'Courier Prime' !important;
+        font-variant: small-caps;
+        color: white !important;
+        text-shadow: 0px 0px 4px var(--void-color), 2px 2px 1px var(--ripple-color);
+        filter: drop-shadow(1px 0px 0px var(--void-color)) drop-shadow(-1px -1px 0px var(--ripple-color)) !important;
+    }
+
+    .botTag_2i8Bfm {
+        display: none;
+    }
+
+    code.inline, code {
+        background-color: var(--void-color);
+        background-image: var(--background-image) !important;
+        background-repeat: no-repeat !important;
+        background-attachment: fixed !important;
+        background-size: cover, cover, cover;
+        background-blend-mode: hard-light;
+        border: 1px solid var(--void-color);
+        border-radius: 0;
     }
 }
