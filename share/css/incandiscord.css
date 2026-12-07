@@ -61,9 +61,12 @@ li[class*=messageListItem_][data-author-username^="of_incandescence"] {
         background-blend-mode: luminosity !important;
         border: 1px solid var(--dark-incandescence-color);
         border-radius: 0;
-        color: var(--bright-incandescence-color);
-        text-shadow: 1px 1px 1px var(--dark-incandescence-color), 2px 2px 4px var(--grey-tint-dark), 1px, 1px, 1px, var(--shadow-color);
         box-shadow: 0px 0px 3px 1px var(--dark-incandescence-color), 0px 0px 8px 3px var(--shadow-color);
+        
+        .messageContent_2i8Bfm {
+            color: var(--bright-incandescence-color) !important;
+            text-shadow: 1px 1px 1px var(--dark-incandescence-color), 2px 2px 4px var(--grey-tint-dark), 1px 1px 1px var(--shadow-color) !important;
+        }
     }
 
     a {
@@ -82,8 +85,15 @@ li[class*=messageListItem_][data-author-username^="of_incandescence"] {
         }
     }
 
-    code.inline {
+    code.inline, code {
+        background-image: var(--background-image) !important;
+        background-repeat: no-repeat !important;
+        background-attachment: fixed !important;
+        background-size: cover !important;
+        background-color: var(--grey-tint) !important;
+        background-blend-mode: luminosity !important;
         border-radius: 0;
+        border: 1px solid var(--grey-tint);
     }
 
     .inlineMediaEmbed_XyW1ZT {
