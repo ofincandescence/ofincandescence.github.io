@@ -253,4 +253,19 @@ li[class*=messageListItem_][data-author-username^="Watcher | Incandescence"] {
         font-size: x-small;
         mix-blend-mode: screen;
     }
+
+    .buttons_SY_P2T {
+        top: 0px;
+    }
+
+    .buttonsInner_SY_P2T {
+        background-color: var(--void-color);
+        background-image: var(--background-image) !important;
+        background-repeat: no-repeat !important;
+        background-attachment: fixed !important;
+        background-size: cover, cover, cover;
+        background-blend-mode: hard-light;
+        border: 1px solid var(--void-color);
+        border-radius: 0;
+    }
 }
